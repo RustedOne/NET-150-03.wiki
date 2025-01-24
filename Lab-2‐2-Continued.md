@@ -1,0 +1,1 @@
+From what I can understand a MAC address is the Destination, source, and type of IP address of a computer. 
